@@ -1,0 +1,23 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Variable1
+  Id: g=216da734c88023c77014d8a6fab69f34
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Variable2
+  Id: g=e7ff2dc0644aa63f353b79285f2e2e86
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Variable3
+  Id: g=bb504b58fa9644e93a02a32a44af0c4f
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Variable4
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: ArrayTest
+  Type: BaseDataVariableType
+  DataType: String
+  ValueRank: OneDimension
+  ArrayDimensions: [10]

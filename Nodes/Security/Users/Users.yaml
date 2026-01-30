@@ -1,0 +1,86 @@
+Name: Users
+Id: g=8cdfe95c558e909385d4fe7ddc9a2655
+Type: UsersCategoryFolder
+Children:
+- Name: User1
+  Id: g=f243b6c22c48e791991475d69547cb45
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=04175efced852a36ef8a025f119ebe7f
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=ccacf23fa2241fe59107aea2a34e2669
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [19,110,250,81,187,232,154,250,127,100,167,192,250,186,54,149,226,60,155,95,164,172,89,57,201,226,85,151,85,220,60,127],
+         "Salt": [98,139,108,160,54,233,184,238,34,77,108,184,227,52,197,242,196,156,21,182,75,154,52,2,219,88,249,223,246,240,119,14]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=121e1617ab61904e90bdadb05af706d9
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2026-01-30T14:58:15.5079779"
+    - Name: History
+      Id: g=7f2938823c55458ed6e455b5f994a698
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[19,110,250,81,187,232,154,250,127,100,167,192,250,186,54,149,226,60,155,95,164,172,89,57,201,226,85,151,85,220,60,127],"Salt":[98,139,108,160,54,233,184,238,34,77,108,184,227,52,197,242,196,156,21,182,75,154,52,2,219,88,249,223,246,240,119,14]}}]
+- Name: User2
+  Id: g=4dc1fbcda5167da5630a567bf96edd1e
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=64558fc9c1c152e157a35b08798dc51b
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=b1c1275c45f1b7f49b5fa1f9f88b6f09
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [19,110,250,81,187,232,154,250,127,100,167,192,250,186,54,149,226,60,155,95,164,172,89,57,201,226,85,151,85,220,60,127],
+         "Salt": [98,139,108,160,54,233,184,238,34,77,108,184,227,52,197,242,196,156,21,182,75,154,52,2,219,88,249,223,246,240,119,14]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=58d64d0d33e17492156311e5b39ee76d
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2026-01-30T14:58:15.5079779"
+    - Name: History
+      Id: g=3a1e6ce3cf9e858e59d1eddbdd714805
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[19,110,250,81,187,232,154,250,127,100,167,192,250,186,54,149,226,60,155,95,164,172,89,57,201,226,85,151,85,220,60,127],"Salt":[98,139,108,160,54,233,184,238,34,77,108,184,227,52,197,242,196,156,21,182,75,154,52,2,219,88,249,223,246,240,119,14]}}]
